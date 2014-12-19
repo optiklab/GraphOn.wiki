@@ -1,6 +1,6 @@
 Welcome to the GraphOn wiki!
 
-You can find more full description on [this](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/graphs.html) page.
+This small application created on C#, WPF. It was an university project work for graphs drawing and solving. You can draw graphs by mouse or build it via graph matrix. You can apply some operations on built graphs and get results, like shortest path by Dijkstra, etc.
 
 ![1](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/GraphOn1.jpg)
 
